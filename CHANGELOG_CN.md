@@ -2,6 +2,14 @@
 
 简体中文 | [English](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
+## r2612.3
+
+自 r2612.2 起的变更：
+
+- 在首次拖动控制中心亮度滑块时读取亮度范围，继续显示拖动进度的百分比。
+
+[发行记录](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.3)
+
 ## r2612.2
 
 自 r2612.1 起的变更：

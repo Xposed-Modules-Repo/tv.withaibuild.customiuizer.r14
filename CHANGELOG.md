@@ -2,6 +2,14 @@
 
 [简体中文](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG_CN.md) | English
 
+## r2612.3
+
+Changes since r2612.2:
+
+- Control Center reads the brightness range on the first slider drag and continues to show the percentage as you drag.
+
+[Release](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.3)
+
 ## r2612.2
 
 Changes since r2612.1:
