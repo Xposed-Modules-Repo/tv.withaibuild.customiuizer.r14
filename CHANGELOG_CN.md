@@ -2,6 +2,16 @@
 
 简体中文 | [English](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
+## r2612.4
+
+自 r2612.3 起的变更：
+
+- 语言选择使用阿拉伯语自称，系统使用地区阿拉伯语时也能匹配阿拉伯语资源。
+- 阿拉伯语界面的页面转场遵循从右到左方向，精确数值输入支持阿拉伯数字和阿拉伯小数点。
+- 左侧图标组注册失败时会清理已加入的视图，避免留下空容器。
+
+[发行记录](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.4)
+
 ## r2612.3
 
 自 r2612.2 起的变更：

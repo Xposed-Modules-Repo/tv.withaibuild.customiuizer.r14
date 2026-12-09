@@ -2,6 +2,16 @@
 
 [简体中文](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG_CN.md) | English
 
+## r2612.4
+
+Changes since r2612.3:
+
+- The language picker displays Arabic in its native script. Regional Arabic system locales also match the Arabic resources.
+- Arabic page transitions follow the right-to-left layout. Exact-value settings accept Arabic-Indic digits and the Arabic decimal separator.
+- If the left-side icon group fails to register, the module removes its view to avoid leaving an empty container.
+
+[Release](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.4)
+
 ## r2612.3
 
 Changes since r2612.2:
