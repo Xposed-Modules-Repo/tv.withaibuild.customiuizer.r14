@@ -2,6 +2,17 @@
 
 [简体中文](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG_CN.md) | English
 
+## r2612.5
+
+Changes since r2612.4:
+
+- “Clear HyperOS update reminder” now clears only the version shown in Settings by default. “Reset Updater” requires separate confirmation. Previously erased data cannot be recovered.
+- Turning off “Disable Xiaomi updater services” restores each service to its original state. Tap “Open system update” to check for updates in the system app.
+- Component recovery records stay on the device through settings imports and resets. You can retry a failed restore.
+- Once the host receives the change, disabling lock screen tile protection stops interception and cancels pending panel reopens. Permission prompt suppression, Settings entry hiding and Wi-Fi password display also stop handling new requests when disabled.
+
+[Release](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.5)
+
 ## r2612.4
 
 Changes since r2612.3:

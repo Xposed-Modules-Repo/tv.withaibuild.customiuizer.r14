@@ -2,6 +2,17 @@
 
 简体中文 | [English](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
+## r2612.5
+
+自 r2612.4 起的变更：
+
+- 「清除澎湃 OS 更新提醒」默认只清除设置中显示的版本提示。「重置更新程序」需要另行确认，已清除的数据无法找回。
+- 关闭「停用小米系统更新服务」时，逐项恢复服务原状态。之后可点「打开系统更新」，在系统更新程序中重新检查。
+- 组件维护记录只保存在本机，导入备份和重置设置都会保留这些记录。恢复失败时可以重试。
+- 宿主收到关闭设置后，锁屏磁贴停止拦截，解锁后不再重开面板。权限弹窗拦截、设置入口隐藏和 Wi-Fi 密码显示也会停止处理后续请求。
+
+[发行记录](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.5)
+
 ## r2612.4
 
 自 r2612.3 起的变更：
