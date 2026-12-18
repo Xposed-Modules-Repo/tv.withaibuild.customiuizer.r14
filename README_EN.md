@@ -4,29 +4,28 @@
 
 System UI and interaction customization for **HyperOS 1 / Android 14 / arm64-v8a**, requiring **libxposed API 102 or later**.
 
-[Download official APK](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/download/705-r2612.6/CustoMIUIzer-A14-r2612.6.apk) · [Release notes](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/tag/705-r2612.6) · [Changelog](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
+[Download official APK](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/download/706-r2612.7/CustoMIUIzer-A14-r2612.7.apk) · [Release notes](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/tag/706-r2612.7) · [Changelog](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
 [Telegram community](https://t.me/customiuizerA14)
 
 ## Current stable release
 
-`r2612.6` · versionCode `705` · `tv.withaibuild.customiuizer.r14`
+`r2612.7` · versionCode `706` · `tv.withaibuild.customiuizer.r14`
 
-APK: `CustoMIUIzer-A14-r2612.6.apk` (6,546,805 bytes)
+APK: `CustoMIUIzer-A14-r2612.7.apk` (6,576,769 bytes)
 
-SHA-256: `aba331d246de63995b0cc73126dfc76fba80a305d5c3f4ae85d9eceaf1f3c4ac`
+SHA-256: `f219dc95b194b3c8a5b836c108248b4d589e37d912c16b7a55d31fd1cdd23443`
 
-[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/e238ada4368aa7a36fdebcc56070dbd8aa39c151): `e238ada4368aa7a36fdebcc56070dbd8aa39c151`
+[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/a7b6a856155bf7b14fccfe3530bcaa274bd333fd): `a7b6a856155bf7b14fccfe3530bcaa274bd333fd`
 
 ## Changes
 
-Changes since r2612.5:
+Changes since r2612.6:
 
-- Added “Remove extra wallpaper dimming” for still wallpapers on the Home and Lock screens. Include Xiaomi Wallpaper in the module scope and reboot after enabling the option.
-- Fixed the portrait status bar appearing beside landscape iOS Deck cards. The bar returns when you leave Recents or rotate back to portrait.
-- Auto VPN can retry a failed connection when you return to an app. Manual disconnections still pause automation.
-- Fixed backups failing to restore immediately after an overwrite. Only CUI2 backups from A14 are supported.
-- Fixed options that could keep affecting wallpaper zoom, blur, brightness and app choosers after being turned off.
+- Added an option to replace “Manage space” with the system's “Clear all data” confirmation. Enable it under App management and restart Security. Enabling it does not delete data.
+- Fixed a problem restoring Xiaomi updater services. Reboot after upgrading, then select “Open system update” to check the services. If the original record is missing, review the list before confirming a reset.
+- Hold Power again to turn off Quick flashlight without changing raise-to-wake settings. Double-pressing Volume Down for the flashlight leaves the camera key unchanged.
+- Reduced redundant battery and temperature polling. Fixed readings that failed to resume, missing lock screen icons and incorrect second-row network speed tint.
 
 ## Installation and compatibility
 
@@ -36,6 +35,6 @@ Changes since r2612.5:
 
 Other Android / HyperOS major versions are unsupported. Do not enable alongside upstream or another CustoMIUIzer fork.
 
-[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/e238ada4368aa7a36fdebcc56070dbd8aa39c151/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/e238ada4368aa7a36fdebcc56070dbd8aa39c151/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
+[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/a7b6a856155bf7b14fccfe3530bcaa274bd333fd/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/a7b6a856155bf7b14fccfe3530bcaa274bd333fd/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
 
 This repository documents published downloads. Unreleased development changes do not describe this APK or its device acceptance.
