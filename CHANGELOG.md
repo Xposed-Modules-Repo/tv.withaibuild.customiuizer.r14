@@ -2,6 +2,21 @@
 
 [简体中文](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG_CN.md) | English
 
+## r2612.8
+
+Changes since r2612.7:
+
+- The new Control Center can display the battery percentage beside the icon independently. Restart System UI after changing this option. Duo uses its own battery settings.
+- Restoring Updater services and other components preserves later manual changes. If services are already restored, the module verifies them and clears the local records. Failed saves can be retried. “Open system update” warns if the daily job service is unavailable.
+- After System apps updater, Daemon or Security is upgraded, confirm a restore once the system, user, signer and original targets have been verified. If only the System apps updater entry was hidden, it can be unhidden even if the app is gone.
+- Changing VPN targets after a manual disconnect no longer reconnects immediately. Wi-Fi rules release the old connection when switching targets and preserve a manually reconnected system VPN when turned off.
+- Returning to Wi-Fi automatic settings rechecks newly granted permissions on the same network. Ringer and rotation notifications no longer trigger VPN connections. Changes to the location list, mode or switches invalidate pending actions.
+- Fixed battery optimization exemptions being lost after sleep. Combining restriction controls with “Clear all data” preserves system app identity. Security keeps Wi-Fi rules on reload and PowerKeeper retains its original app groups. Restart the device after changing restriction or battery exemption persistence settings.
+- Turning off the visualizer stops audio capture. The spectrum uses the actual sample rate. Silence no longer restarts rendering and hidden views skip artwork and wallpaper reads.
+- Updated the WeChat donation code in About and the project documentation.
+
+[Release](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.8)
+
 ## r2612.7
 
 Changes since r2612.6:
