@@ -4,28 +4,27 @@
 
 System UI and interaction customization for **HyperOS 1 / Android 14 / arm64-v8a**, requiring **libxposed API 102 or later**.
 
-[Download official APK](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/download/707-r2612.8/CustoMIUIzer-A14-r2612.8.apk) · [Release notes](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/tag/707-r2612.8) · [Changelog](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
+[Download official APK](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/download/708-r2612.9/CustoMIUIzer-A14-r2612.9.apk) · [Release notes](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/releases/tag/708-r2612.9) · [Changelog](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
 [Telegram community](https://t.me/customiuizerA14)
 
 ## Current stable release
 
-`r2612.8` · versionCode `707` · `tv.withaibuild.customiuizer.r14`
+`r2612.9` · versionCode `708` · `tv.withaibuild.customiuizer.r14`
 
-APK: `CustoMIUIzer-A14-r2612.8.apk` (6,607,217 bytes)
+APK: `CustoMIUIzer-A14-r2612.9.apk` (6,616,657 bytes)
 
-SHA-256: `0fe605db090e37c6708257bff62b62b5a009379dc951de1aed001b0b28923c95`
+SHA-256: `def6cdf8bc463241f226ebde29c9bbc55670eeab8a8eebd8bc823842064dc3dc`
 
-[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/b303173cd4c7c704942471bff8a7b4a238674f69): `b303173cd4c7c704942471bff8a7b4a238674f69`
+[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/a26be09f02f19a060da06b2cff5e4b2208bfde01): `a26be09f02f19a060da06b2cff5e4b2208bfde01`
 
 ## Changes
 
-Changes since r2612.7:
+Changes since r2612.8:
 
-- Added “Always show battery percentage” under System → Control Center. It is off by default. Restart System UI after enabling it. The status bar and lock screen keep their own settings.
-- Fixed maintenance switches getting stuck after system app upgrades. Restores preserve later manual changes. “Open system update” checks the daily job service first.
-- Fixed VPN reconnections after manual disconnects, Wi-Fi rules disconnecting a new session, and stale location rules changing location settings.
-- Fixed battery exemptions being lost after sleep and audio capture continuing after the visualizer was turned off. Reboot after upgrading.
+- If System update stopped opening after you disabled services in an earlier version, use “Restore update service defaults” to review restrictions and confirm the reset. It works without a saved record and keeps Updater data.
+- Open selected links in your default browser or turn NFC on temporarily for Xiaomi quick cards. Both options are off by default. Restart the device after first enabling them.
+- Fixed floating windows opened from notifications and tiles, and multi-window controls in Recents. Turning off orientation lock or removing its tile returns rotation control to the system.
 
 ## Installation and compatibility
 
@@ -35,8 +34,8 @@ Changes since r2612.7:
 
 Other Android / HyperOS major versions are unsupported. Do not enable alongside upstream or another CustoMIUIzer fork.
 
-[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/b303173cd4c7c704942471bff8a7b4a238674f69/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/b303173cd4c7c704942471bff8a7b4a238674f69/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
+[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/a26be09f02f19a060da06b2cff5e4b2208bfde01/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/a26be09f02f19a060da06b2cff5e4b2208bfde01/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
 
 This repository documents published downloads. Unreleased development changes do not describe this APK or its device acceptance.
 
-<img src="https://raw.githubusercontent.com/thetvplus/customiuizer-a14/b303173cd4c7c704942471bff8a7b4a238674f69/app/src/main/res/drawable-nodpi/wechat_donation_code.webp" alt="WeChat donation code" width="320">
+<img src="https://raw.githubusercontent.com/thetvplus/customiuizer-a14/a26be09f02f19a060da06b2cff5e4b2208bfde01/app/src/main/res/drawable-nodpi/wechat_donation_code.webp" alt="WeChat donation code" width="320">
