@@ -12,18 +12,18 @@ System UI and interaction customization for **HyperOS 1 / Android 14 / arm64-v8a
 
 `r2612.9` · versionCode `708` · `tv.withaibuild.customiuizer.r14`
 
-APK: `CustoMIUIzer-A14-r2612.9.apk` (6,616,657 bytes)
+APK: `CustoMIUIzer-A14-r2612.9.apk` (6,616,081 bytes)
 
-SHA-256: `def6cdf8bc463241f226ebde29c9bbc55670eeab8a8eebd8bc823842064dc3dc`
+SHA-256: `e5ac2470725114fa3d6b29a2d9eec81c84504e4f54e875c82bc1a3dc4643f5b7`
 
-[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/a26be09f02f19a060da06b2cff5e4b2208bfde01): `a26be09f02f19a060da06b2cff5e4b2208bfde01`
+[Source commit](https://github.com/thetvplus/customiuizer-a14/commit/29b42e6e63a2a53339761a38d7b79efeaedf58fc): `29b42e6e63a2a53339761a38d7b79efeaedf58fc`
 
 ## Changes
 
 Changes since r2612.8:
 
 - If System update stopped opening after you disabled services in an earlier version, use “Restore update service defaults” to review restrictions and confirm the reset. It works without a saved record and keeps Updater data.
-- Open selected links in your default browser or turn NFC on temporarily for Xiaomi quick cards. Both options are off by default. Restart the device after first enabling them.
+- Choose which system and third-party apps open web links in your default browser. Search by app or package name. Xiaomi quick cards can also turn NFC on temporarily. Both options are off by default. Restart the device after first enabling them.
 - Fixed floating windows opened from notifications and tiles, and multi-window controls in Recents. Turning off orientation lock or removing its tile returns rotation control to the system.
 
 ## Installation and compatibility
@@ -34,8 +34,8 @@ Changes since r2612.8:
 
 Other Android / HyperOS major versions are unsupported. Do not enable alongside upstream or another CustoMIUIzer fork.
 
-[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/a26be09f02f19a060da06b2cff5e4b2208bfde01/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/a26be09f02f19a060da06b2cff5e4b2208bfde01/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
+[Published usage guide](https://github.com/thetvplus/customiuizer-a14/blob/29b42e6e63a2a53339761a38d7b79efeaedf58fc/README_EN.md) · [Published compatibility matrix](https://github.com/thetvplus/customiuizer-a14/blob/29b42e6e63a2a53339761a38d7b79efeaedf58fc/COMPATIBILITY.md) · [Project home](https://github.com/thetvplus/customiuizer-a14/blob/main/README_EN.md)
 
 This repository documents published downloads. Unreleased development changes do not describe this APK or its device acceptance.
 
-<img src="https://raw.githubusercontent.com/thetvplus/customiuizer-a14/a26be09f02f19a060da06b2cff5e4b2208bfde01/app/src/main/res/drawable-nodpi/wechat_donation_code.webp" alt="WeChat donation code" width="320">
+<img src="https://raw.githubusercontent.com/thetvplus/customiuizer-a14/29b42e6e63a2a53339761a38d7b79efeaedf58fc/app/src/main/res/drawable-nodpi/wechat_donation_code.webp" alt="WeChat donation code" width="320">
