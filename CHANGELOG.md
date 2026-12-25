@@ -2,6 +2,19 @@
 
 [简体中文](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG_CN.md) | English
 
+## r2612.10
+
+Changes since r2612.9:
+
+- Fixed iOS Deck losing its stacked layout when a floating window was open.
+- Fixed an issue where rotating the screen while entering iOS Deck could interrupt the gesture or reuse card positions from the previous orientation.
+- Reduced repeated scroll calculations and header layout work as Deck cards settle.
+- Simplified app selection for the clock and calendar. The hidden apps page requests the list again if the view is recreated before the launcher replies.
+- Turning off screenshot customization restores the system format, quality and folder for subsequent saves. The quality slider now works with the default JPEG selection. Changing formats preserves extension-like text inside file names.
+- The music visualizer stops requesting frames once the bars reach their targets. Reapplying the same color interval preserves the current timer.
+
+[Release](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.10)
+
 ## r2612.9
 
 Changes since r2612.8:

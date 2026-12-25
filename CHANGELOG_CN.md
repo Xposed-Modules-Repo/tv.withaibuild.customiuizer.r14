@@ -2,6 +2,19 @@
 
 简体中文 | [English](https://github.com/Xposed-Modules-Repo/tv.withaibuild.customiuizer.r14/blob/main/CHANGELOG.md)
 
+## r2612.10
+
+自 r2612.9 起的变更：
+
+- 修复打开小窗后，iOS Deck 最近任务中的所有卡片退回平铺的问题。
+- 修复横竖屏切换时进入 iOS Deck 可能中断手势或沿用上一个方向卡片位置的问题。
+- 减少 Deck 卡片停稳时重复计算滚动边界和排列标题的开销。
+- 简化时钟、日历等应用选择流程。隐藏应用页面重建时，若尚未收到桌面的隐藏名单，会重新请求。
+- 截图自定义关闭后，后续保存使用系统原有格式、质量和目录。修正默认 JPEG 的质量选项，改格式时保留文件名中间的扩展名文字。
+- 音乐频谱到达目标高度后停止请求下一帧。重复收到相同的变色间隔时，保留当前计时进度。
+
+[发行记录](https://github.com/thetvplus/customiuizer-a14/releases/tag/r2612.10)
+
 ## r2612.9
 
 自 r2612.8 起的变更：
